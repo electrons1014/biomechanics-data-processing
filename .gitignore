@@ -6,3 +6,5 @@ full-data/
 processing-script/.venv/
 
 # R virtual environment
+stats-analysis/.Rprofile
+stats-analysis/renv
